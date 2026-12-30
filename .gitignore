@@ -1,0 +1,12 @@
+# Keep paid Pro archive strictly private (upload to Google Drive / Gumroad / Lemon Squeezy only!)
+dist/Aprica-Flow-OS-Pro.zip
+
+# Local / OS / Python / Node noise
+.env
+.env.*
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+.DS_Store
+Thumbs.db

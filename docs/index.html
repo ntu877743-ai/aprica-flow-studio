@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aprica Flow Studio — Tự động hóa chốt đơn &amp; UI/UX 0đ phí server</title>
+    <meta
+      name="description"
+      content="Hệ thống website bán hàng, Bot Telegram chốt đơn, đối soát VietQR 3 lớp và Google Sheets CRM chạy 24/7 với 0đ phí duy trì hàng tháng."
+    />
+    <meta property="og:title" content="Aprica Flow Studio — Zero-Cost Automation &amp; UI/UX" />
+    <meta
+      property="og:description"
+      content="Automated sales website, Telegram Bot, 3-layer VietQR verification, Google Sheets CRM &amp; high-converting UI/UX landing pages delivered in 24–48h."
+    />
+    <meta property="og:image" content="assets/cover_pro.jpg" />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="Aprica Flow Studio Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M12 2.5L21 19.5H16.6L12 10.6L7.4 19.5H3L12 2.5Z"
+                fill="url(#apricaGrad)"
+              />
+              <path d="M9.6 15.8H14.4L12 20.5L9.6 15.8Z" fill="#22C55E" />
+              <defs>
+                <linearGradient id="apricaGrad" x1="3" y1="2.5" x2="21" y2="19.5" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#FFB088" />
+                  <stop offset="1" stop-color="#FF7A45" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </span>
+          <span>Aprica Flow Studio</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="#demo" data-i18n="navDemo">Demo</a>
+          <a href="#products" data-i18n="navProducts">Sản phẩm</a>
+          <a href="#services" data-i18n="navServices">Dịch vụ</a>
+          <a href="#brief" data-i18n="navContact">Đặt làm</a>
+          <a href="#faq" data-i18n="navFaq">FAQ</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-toggle" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn active" data-lang="vi">VI</button>
+            <button type="button" class="lang-btn" data-lang="en">EN</button>
+          </div>
+          <button
+            type="button"
+            class="btn btn-primary btn-sm"
+            data-open-checkout="pro"
+            data-i18n="navCta"
+          >
+            Mua Bản Pro
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <span class="badge badge-live">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span data-i18n="heroBadge">0đ phí duy trì/tháng • Chạy 24/7 kể cả khi offline</span>
+            </span>
+            <h1>
+              <span data-i18n="heroTitleA">Tự động chốt đơn, thu tiền VietQR &amp; giao hàng 24/7</span>
+              <br />
+              <span class="gradient-text" data-i18n="heroTitleB">không tốn 1 đồng server.</span>
+            </h1>
+            <p class="hero-subtitle" data-i18n="heroSubtitle">
+              Bộ công cụ Google Sheets + Bot Telegram + đối soát thanh toán 3 lớp và dịch vụ dựng Landing Page UI/UX chuẩn chuyển đổi, bàn giao trong 24–48 giờ.
+            </p>
+            <div class="hero-cta-row">
+              <button
+                type="button"
+                class="btn btn-primary"
+                data-open-checkout="lite"
+                data-i18n="heroCtaPrimary"
+              >
+                Tải Bản Lite Miễn Phí
+              </button>
+              <a href="#demo" class="btn btn-secondary" data-i18n="heroCtaSecondary">
+                Xem Demo Tự Động
+              </a>
+            </div>
+            <div class="hero-metrics">
+              <div class="metric-pill">
+                <strong class="mono">$0/mo</strong>
+                <span data-i18n="metric1">Phí hosting &amp; server</span>
+              </div>
+              <div class="metric-pill">
+                <strong class="mono">3–60s</strong>
+                <span data-i18n="metric2">Tự đối soát &amp; giao hàng</span>
+              </div>
+              <div class="metric-pill">
+                <strong class="mono">24–48h</strong>
+                <span data-i18n="metric3">Bàn giao gói dịch vụ</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual-card">
+            <img
+              src="assets/hero_visual.jpg"
+              alt="Aprica Flow Studio automated workflow architecture visualization"
+              loading="eager"
+            />
+            <div class="hero-visual-footer">
+              <span class="mono">GitHub Pages + Apps Script + Telegram</span>
+              <span class="badge badge-apricot" data-i18n="heroVisualTag">Live System</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- INTERACTIVE SIMULATOR -->
+      <section id="demo" class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="badge badge-apricot" data-i18n="demoBadge">Trải nghiệm thực tế</span>
+            <h2 data-i18n="demoTitle">Mô phỏng luồng tự động chốt đơn &amp; giao hàng 24/7</h2>
+            <p data-i18n="demoSubtitle">
+              Chính website bạn đang xem là hệ thống sống chạy trên hạ tầng miễn phí vĩnh viễn của Google &amp; GitHub — tốn 0 token AI để vận hành.
+            </p>
+          </div>
+
+          <div class="card sim-wrapper">
+            <div class="sim-topbar">
+              <div>
+                <strong data-i18n="simHeading">Kịch bản: Khách mua Aprica Flow OS — Bản Pro lúc 02:15 sáng</strong>
+                <div class="mono" style="font-size:0.8rem;color:var(--text-dim)" id="simOrderCode">ORDER: AFS-DEMO24</div>
+              </div>
+              <button type="button" class="btn btn-primary btn-sm" id="runSimBtn" data-i18n="simRunBtn">
+                Chạy thử luồng tự động
+              </button>
+            </div>
+
+            <div class="sim-steps" id="simSteps">
+              <div class="sim-step" data-step="0">
+                <span class="sim-step-num">01</span>
+                <h3 data-i18n="simS1Title">Khách đặt hàng</h3>
+                <p data-i18n="simS1Desc">Chọn gói trên Web hoặc Telegram, hệ thống tạo mã AFS-XXXXXX và lưu vào Sheets.</p>
+              </div>
+              <div class="sim-step" data-step="1">
+                <span class="sim-step-num">02</span>
+                <h3 data-i18n="simS2Title">Sinh VietQR động</h3>
+                <p data-i18n="simS2Desc">Tự điền sẵn số tiền 299.000đ và đúng nội dung chuyển khoản chỉ với 1 lần quét.</p>
+              </div>
+              <div class="sim-step" data-step="2">
+                <span class="sim-step-num">03</span>
+                <h3 data-i18n="simS3Title">Đối soát 3 lớp</h3>
+                <p data-i18n="simS3Desc">SePay Webhook (3s) + Quét Gmail ngân hàng (1p) + Nút duyệt 1 chạm Telegram.</p>
+              </div>
+              <div class="sim-step" data-step="3">
+                <span class="sim-step-num">04</span>
+                <h3 data-i18n="simS4Title">Tự giao &amp; Báo doanh thu</h3>
+                <p data-i18n="simS4Desc">Gửi link tải qua Email + Telegram cho khách và cập nhật KPI về máy bạn ngay.</p>
+              </div>
+            </div>
+
+            <div class="sim-log">
+              <span id="simLogText" data-i18n="simReady">Sẵn sàng: Bấm "Chạy thử luồng tự động" để xem từng bước xử lý.</span>
+              <span class="sim-status-tag" id="simStatusTag">IDLE</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DIGITAL PRODUCTS -->
+      <section id="products" class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="badge badge-apricot" data-i18n="prodBadge">Sản phẩm số tải ngay</span>
+            <h2 data-i18n="prodTitle">Aprica Flow OS — Bộ công cụ bán hàng 0đ phí duy trì</h2>
+            <p data-i18n="prodSubtitle">
+              Dành cho chủ shop online, freelancer và studio nhỏ muốn ngừng trả phí phần mềm thuê bao mỗi tháng.
+            </p>
+          </div>
+
+          <div class="products-grid">
+            <!-- LITE -->
+            <article class="card card-flex">
+              <span class="badge" style="width:fit-content" data-i18n="liteBadge">Lead Magnet • Miễn phí</span>
+              <h3 style="margin:0.85rem 0 0.2rem;font-size:1.45rem" data-i18n="liteName">Aprica Flow OS — Bản Lite</h3>
+              <p style="margin:0;color:var(--text-muted);font-size:0.92rem" data-i18n="liteDesc">
+                Phiên bản khởi đầu gọn nhẹ để bạn trải nghiệm ngay quy trình quản lý đơn hàng và tạo VietQR tự động.
+              </p>
+              <div class="price-row">
+                <span class="price-main" data-price="lite-main">0đ</span>
+                <span class="price-alt" data-price="lite-alt">Free ($0)</span>
+              </div>
+              <div class="delivery-note" data-i18n="liteDelivery">Tải ngay sau khi nhập email</div>
+              <ul class="feature-list">
+                <li data-i18n="liteF1">Hướng dẫn thiết lập Google Sheets quản lý đơn &amp; thu chi cơ bản</li>
+                <li data-i18n="liteF2">Công thức tự sinh ảnh mã VietQR động theo từng dòng đơn hàng</li>
+                <li data-i18n="liteF3">Checklist tối ưu quy trình chốt đơn 0đ phí server</li>
+                <li data-i18n="liteF4">Tài liệu hướng dẫn song ngữ Việt / Anh</li>
+              </ul>
+              <div class="card-actions">
+                <button type="button" class="btn btn-secondary btn-block" data-open-checkout="lite" data-i18n="liteBtn">
+                  Nhận Bản Lite Miễn Phí
+                </button>
+              </div>
+            </article>
+
+            <!-- PRO -->
+            <article class="card card-featured card-flex">
+              <img
+                src="assets/cover_pro.jpg"
+                alt="Aprica Flow OS Pro Bento Dashboard and Telegram Bot preview"
+                class="product-cover"
+                loading="lazy"
+              />
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:0.6rem;flex-wrap:wrap">
+                <span class="badge badge-apricot" data-i18n="proBadge">Bán chạy nhất • Tự giao 24/7</span>
+                <span class="mono" style="font-size:0.78rem;color:var(--text-dim)">v1.0 • 0 AI Tokens</span>
+              </div>
+              <h3 style="margin:0.75rem 0 0.2rem;font-size:1.55rem" data-i18n="proName">Aprica Flow OS — Bản Pro</h3>
+              <p style="margin:0;color:var(--text-muted);font-size:0.93rem" data-i18n="proDesc">
+                Trọn bộ Google Sheets 5 tab + mã nguồn Bot Telegram chốt đơn + đối soát VietQR/Gmail 3 lớp + tự giao hàng Email.
+              </p>
+              <div class="price-row">
+                <span class="price-main" data-price="pro-main">299.000đ</span>
+                <span class="price-alt" data-price="pro-alt">~$19 USD quốc tế</span>
+              </div>
+              <div class="delivery-note" data-i18n="proDelivery">Tự động giao hàng 24/7 trong 3–60 giây</div>
+              <ul class="feature-list">
+                <li data-i18n="proF1">Template Google Sheets 5 tab: Dashboard KPI, Orders (tự sinh VietQR), CRM, Cashflow, Config</li>
+                <li data-i18n="proF2">Bot Telegram bán hàng (`CustomerBot.gs`) chạy 24/7 trên Google Apps Script miễn phí</li>
+                <li data-i18n="proF3">Đối soát tự động 3 lớp: SePay Webhook + Gmail biến động số dư + Nút duyệt 1 chạm</li>
+                <li data-i18n="proF4">Vận hành bằng code thuần (0 tốn token AI) — hỗ trợ tùy chọn gắn Gemini API Free</li>
+                <li data-i18n="proF5">Hướng dẫn cài đặt chi tiết 5 phút (VI &amp; EN) + quyền sử dụng trọn đời</li>
+              </ul>
+              <div class="card-actions">
+                <button type="button" class="btn btn-primary btn-block" data-open-checkout="pro" data-i18n="proBtn">
+                  Mua Bản Pro — Tự Giao 24/7
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRODUCTIZED SERVICES -->
+      <section id="services" class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="badge badge-apricot" data-i18n="srvBadge">Dịch vụ đóng gói trọn gói</span>
+            <h2 data-i18n="srvTitle">Cần chúng tôi dựng sẵn &amp; chạy mượt cho bạn?</h2>
+            <p data-i18n="srvSubtitle">
+              Giá cố định minh bạch, không phí ẩn, bàn giao mã nguồn sạch và bảo hành kỹ thuật sau khi lên sóng.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <article class="card card-flex">
+              <div class="service-top">
+                <span class="service-tag">24H DELIVERY</span>
+                <span class="badge" data-i18n="srv1Tag">Khởi động nhanh</span>
+              </div>
+              <h3 style="margin:0 0 0.35rem;font-size:1.3rem" data-i18n="srv1Name">Starter Automation Setup</h3>
+              <p style="margin:0;color:var(--text-muted);font-size:0.9rem" data-i18n="srv1Desc">
+                Cài đặt trọn gói Google Sheets CRM + Bot Telegram chốt đơn + đối soát thanh toán VietQR/Email riêng cho shop của bạn.
+              </p>
+              <div class="price-row">
+                <span class="price-main" data-price="starter-main">1.490.000đ</span>
+                <span class="price-alt" data-price="starter-alt">$69 USD</span>
+              </div>
+              <div class="delivery-note" data-i18n="srv1Delivery">Bàn giao trong 24 giờ</div>
+              <ul class="feature-list">
+                <li data-i18n="srv1F1">Tùy biến 100% theo sản phẩm, giá và ngân hàng của bạn</li>
+                <li data-i18n="srv1F2">Cấu hình Bot Telegram + Menu tương tác + Duyệt 1 chạm</li>
+                <li data-i18n="srv1F3">Test thực tế đơn hàng giả lập &amp; bàn giao video/tài liệu</li>
+              </ul>
+              <div class="card-actions">
+                <button type="button" class="btn btn-secondary btn-block" data-open-checkout="starter" data-i18n="srvBtn">
+                  Đặt gói dịch vụ
+                </button>
+              </div>
+            </article>
+
+            <article class="card card-flex">
+              <div class="service-top">
+                <span class="service-tag">UI/UX CRAFT</span>
+                <span class="badge badge-apricot" data-i18n="srv2Tag">Thiết kế &amp; Code</span>
+              </div>
+              <h3 style="margin:0 0 0.35rem;font-size:1.3rem" data-i18n="srv2Name">UI/UX Landing Page &amp; Redesign</h3>
+              <p style="margin:0;color:var(--text-muted);font-size:0.9rem" data-i18n="srv2Desc">
+                Thiết kế lại hoặc dựng mới Landing Page theo phong cách Bento / SaaS hiện đại, tối ưu mobile và tỷ lệ chuyển đổi.
+              </p>
+              <div class="price-row">
+                <span class="price-main" data-price="uiux-main">1.990.000đ</span>
+                <span class="price-alt" data-price="uiux-alt">$89 USD</span>
+              </div>
+              <div class="delivery-note" data-i18n="srv2Delivery">Bàn giao trong 24–48 giờ</div>
+              <ul class="feature-list">
+                <li data-i18n="srv2F1">Giao diện Dark/Light sắc nét, chuẩn responsive desktop &amp; mobile</li>
+                <li data-i18n="srv2F2">Tích hợp form nhận khách, SEO meta &amp; tốc độ tải tức thì</li>
+                <li data-i18n="srv2F3">Deploy miễn phí lên GitHub Pages hoặc Cloudflare Pages</li>
+              </ul>
+              <div class="card-actions">
+                <button type="button" class="btn btn-secondary btn-block" data-open-checkout="uiux" data-i18n="srvBtn">
+                  Đặt gói dịch vụ
+                </button>
+              </div>
+            </article>
+
+            <article class="card card-featured card-flex">
+              <div class="service-top">
+                <span class="service-tag">FULL STACK</span>
+                <span class="badge badge-live" data-i18n="srv3Tag">Phổ biến nhất</span>
+              </div>
+              <h3 style="margin:0 0 0.35rem;font-size:1.3rem" data-i18n="srv3Name">Pro Launchpad (Full System)</h3>
+              <p style="margin:0;color:var(--text-muted);font-size:0.9rem" data-i18n="srv3Desc">
+                Trọn bộ cỗ máy bán hàng 24/7 giống hệt trang này: Website song ngữ + Bot Telegram + VietQR tự đối soát + CRM + Auto-Email.
+              </p>
+              <div class="price-row">
+                <span class="price-main" data-price="launchpad-main">2.990.000đ</span>
+                <span class="price-alt" data-price="launchpad-alt">$129 USD</span>
+              </div>
+              <div class="delivery-note" data-i18n="srv3Delivery">Bàn giao hoàn chỉnh trong 48 giờ</div>
+              <ul class="feature-list">
+                <li data-i18n="srv3F1">Website bán hàng/portfolio song ngữ VI/EN + Modal thanh toán</li>
+                <li data-i18n="srv3F2">Bot Telegram + Đối soát 3 lớp (SePay/Gmail/1-chạm) + Tự giao hàng</li>
+                <li data-i18n="srv3F3">Gmail Auto-Responder + Radar báo cáo KPI 21:00 mỗi ngày</li>
+              </ul>
+              <div class="card-actions">
+                <button type="button" class="btn btn-primary btn-block" data-open-checkout="launchpad" data-i18n="srvBtnBest">
+                  Đặt Pro Launchpad
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <div class="architecture-grid">
+            <div class="mini-card">
+              <span class="mono" style="color:var(--apricot-soft);font-size:0.8rem">01 / ZERO LOCK-IN</span>
+              <h4 data-i18n="arch1Title">100% bạn sở hữu mã nguồn</h4>
+              <p data-i18n="arch1Desc">Chạy thẳng trên Google Drive &amp; GitHub của bạn. Không lo bị khóa tài khoản nền tảng trung gian.</p>
+            </div>
+            <div class="mini-card">
+              <span class="mono" style="color:var(--apricot-soft);font-size:0.8rem">02 / ZERO AI QUOTA RISK</span>
+              <h4 data-i18n="arch2Title">Chạy 24/7 không phụ thuộc quota AI</h4>
+              <p data-i18n="arch2Desc">Hệ thống cốt lõi dùng code thuần ổn định tuyệt đối. Chỉ dùng AI miễn phí như tùy chọn mở rộng.</p>
+            </div>
+            <div class="mini-card">
+              <span class="mono" style="color:var(--apricot-soft);font-size:0.8rem">03 / GLOBAL READY</span>
+              <h4 data-i18n="arch3Title">Hỗ trợ cả VN &amp; Quốc tế</h4>
+              <p data-i18n="arch3Desc">Thu tiền nội địa qua VietQR/MoMo về thẳng tài khoản bạn; quốc tế qua Gumroad/Lemon Squeezy/Payoneer.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICE BRIEF FORM -->
+      <section id="brief" class="section">
+        <div class="container">
+          <div class="card intake-grid">
+            <div>
+              <span class="badge badge-apricot" data-i18n="briefBadge">Tư vấn &amp; đặt lịch nhanh</span>
+              <h2 style="margin:0.85rem 0 0.65rem;font-size:1.85rem;letter-spacing:-0.02em" data-i18n="briefTitle">
+                Gửi mô tả nhu cầu — nhận đề xuất &amp; timeline trong 2 giờ
+              </h2>
+              <p style="margin:0 0 1.2rem;color:var(--text-muted);font-size:0.94rem" data-i18n="briefDesc">
+                Chỉ cần mô tả ngắn sản phẩm bạn đang bán hoặc giao diện bạn muốn làm lại. Chúng tôi sẽ gửi phương án kỹ thuật rõ ràng trước khi nhận cọc 50%.
+              </p>
+              <div class="mini-card" style="background:#0a0d14">
+                <div class="mono" style="font-size:0.8rem;color:var(--emerald)">DIRECT CHANNELS</div>
+                <p style="margin-top:0.45rem;font-size:0.88rem">
+                  Email: <a id="directEmailLink" href="mailto:ntu877743@gmail.com" style="color:var(--apricot-soft);text-decoration:underline">ntu877743@gmail.com</a>
+                </p>
+                <p style="margin-top:0.25rem;font-size:0.88rem">
+                  Telegram: <a id="directTelegramLink" href="https://t.me/ApricaFlowBot" target="_blank" rel="noopener" style="color:var(--apricot-soft);text-decoration:underline">@ApricaFlowBot</a>
+                </p>
+              </div>
+            </div>
+
+            <form id="briefForm" class="form-grid" novalidate>
+              <div class="field">
+                <label for="briefName" data-i18n="fName">Họ tên / Tên shop</label>
+                <input class="input" id="briefName" name="name" required placeholder="VD: Minh Store" />
+              </div>
+              <div class="field">
+                <label for="briefContact" data-i18n="fContact">Email hoặc Telegram</label>
+                <input class="input" id="briefContact" name="contact" required placeholder="email@domain.com / @username" />
+              </div>
+              <div class="field">
+                <label for="briefPackage" data-i18n="fPackage">Gói quan tâm</label>
+                <select class="select" id="briefPackage" name="package">
+                  <option value="starter">Starter Automation Setup (1.490k / $69)</option>
+                  <option value="uiux">UI/UX Landing Page &amp; Redesign (1.990k / $89)</option>
+                  <option value="launchpad" selected>Pro Launchpad Full System (2.990k / $129)</option>
+                  <option value="custom">Custom Project / Yêu cầu riêng</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="briefTimeline" data-i18n="fTimeline">Thời gian mong muốn</label>
+                <select class="select" id="briefTimeline" name="timeline">
+                  <option value="24-48h">Gấp (24–48 giờ)</option>
+                  <option value="3-5d">Tiêu chuẩn (3–5 ngày)</option>
+                  <option value="flexible">Linh hoạt</option>
+                </select>
+              </div>
+              <div class="field field-full">
+                <label for="briefMessage" data-i18n="fMessage">Mô tả ngắn yêu cầu của bạn</label>
+                <textarea
+                  class="textarea"
+                  id="briefMessage"
+                  name="message"
+                  required
+                  placeholder="Bạn đang bán gì, muốn tự động bước nào hoặc link website cũ cần làm lại..."
+                ></textarea>
+              </div>
+              <div class="field field-full">
+                <button type="submit" class="btn btn-primary btn-block" id="briefSubmitBtn" data-i18n="fSubmit">
+                  Gửi yêu cầu dự án
+                </button>
+                <div id="briefResult" class="notice-box notice-success hidden" role="status"></div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="badge" data-i18n="faqBadge">Câu hỏi thường gặp</span>
+            <h2 data-i18n="faqTitle">Giải đáp nhanh trước khi bắt đầu</h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary data-i18n="q1">Hệ thống có thật sự miễn phí 0đ/tháng vĩnh viễn không?</summary>
+              <p data-i18n="a1">
+                Có. Website chạy trên GitHub Pages, bộ máy xử lý chạy trên Google Apps Script và dữ liệu lưu trên Google Sheets cá nhân của bạn — tất cả đều có gói miễn phí vĩnh viễn đủ dùng cho hàng nghìn đơn hàng/tháng.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="q2">Tôi không biết lập trình thì có dùng được Bản Pro không?</summary>
+              <p data-i18n="a2">
+                Được. Bản Pro đi kèm bảng Config 1 trang và hướng dẫn từng cú click trong 5 phút (bằng tiếng Việt &amp; tiếng Anh). Bạn chỉ cần sao chép file Sheets, dán mã vào và điền số tài khoản/Token Telegram của riêng bạn.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="q3">Khách quốc tế không có tài khoản ngân hàng VN thì thanh toán thế nào?</summary>
+              <p data-i18n="a3">
+                Chúng tôi hỗ trợ thanh toán quốc tế qua Gumroad / Lemon Squeezy (thẻ Visa/Mastercard, Apple Pay) hoặc xuất hóa đơn trực tiếp qua Payoneer / Wise / PayPal. Tiền VNĐ nội địa luôn hỗ trợ quét VietQR tự động 3 giây.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="q4">Nếu AI hết quota hoặc tôi tắt máy tính thì hệ thống có ngừng hoạt động không?</summary>
+              <p data-i18n="a4">
+                Không. Toàn bộ luồng chốt đơn, sinh VietQR, đối soát 3 lớp, lưu CRM và giao file đều chạy bằng code thuần trên server đám mây của Google &amp; GitHub — hoạt động 24/7 kể cả khi máy bạn tắt và không tiêu tốn 1 token AI nào.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong style="color:var(--text)">Aprica Flow Studio</strong> —
+          <span data-i18n="footerTag">Zero-Cost Automation &amp; UI/UX Systems</span>
+        </div>
+        <div class="footer-links">
+          <a href="#demo">Demo</a>
+          <a href="#products" data-i18n="navProducts">Sản phẩm</a>
+          <a href="#services" data-i18n="navServices">Dịch vụ</a>
+          <a id="footerEmailLink" href="mailto:ntu877743@gmail.com">ntu877743@gmail.com</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- SMART CHECKOUT MODAL -->
+    <div class="modal-backdrop" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <div>
+            <span class="badge badge-apricot" id="checkoutBadge">Checkout</span>
+            <h3 id="checkoutTitle" style="margin-top:0.5rem">Aprica Flow OS — Pro</h3>
+            <div style="font-size:0.88rem;color:var(--text-muted)" id="checkoutPriceLabel">299.000đ / $19 USD</div>
+          </div>
+          <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close modal">×</button>
+        </div>
+
+        <div class="tabs" id="checkoutTabs">
+          <button type="button" class="tab-btn active" data-paytab="vn" data-i18n="tabVn">
+            Việt Nam (VietQR)
+          </button>
+          <button type="button" class="tab-btn" data-paytab="intl" data-i18n="tabIntl">
+            International (USD)
+          </button>
+        </div>
+
+        <!-- LITE FREE FLOW -->
+        <div id="litePanel" class="hidden">
+          <form id="liteForm" style="display:grid;gap:0.85rem">
+            <div class="field">
+              <label for="liteName" data-i18n="mName">Tên của bạn</label>
+              <input class="input" id="liteName" required placeholder="VD: Lan Anh" />
+            </div>
+            <div class="field">
+              <label for="liteEmail" data-i18n="mEmail">Email nhận bộ tài liệu</label>
+              <input class="input" id="liteEmail" type="email" required placeholder="you@email.com" />
+            </div>
+            <button type="submit" class="btn btn-primary btn-block" data-i18n="liteUnlockBtn">
+              Mở khóa link tải ngay
+            </button>
+          </form>
+          <div id="liteSuccess" class="notice-box notice-success hidden">
+            <div data-i18n="liteUnlockedText">Đã ghi nhận! Bấm nút dưới để tải gói Aprica Flow OS — Lite:</div>
+            <a id="liteDownloadAnchor" class="btn btn-primary btn-sm" style="margin-top:0.7rem" href="#" target="_blank" rel="noopener">
+              Download Lite (.zip)
+            </a>
+          </div>
+        </div>
+
+        <!-- VN VIETQR FLOW -->
+        <div id="vnPanel">
+          <form id="vnOrderForm" style="display:grid;gap:0.8rem">
+            <div class="field">
+              <label for="vnName" data-i18n="mName">Tên của bạn</label>
+              <input class="input" id="vnName" required placeholder="VD: Hoàng Nam" />
+            </div>
+            <div class="field">
+              <label for="vnEmail" data-i18n="mEmail">Email nhận sản phẩm / hóa đơn</label>
+              <input class="input" id="vnEmail" type="email" required placeholder="you@email.com" />
+            </div>
+            <div class="field">
+              <label for="vnTelegram" data-i18n="mTelegram">Telegram username (không bắt buộc)</label>
+              <input class="input" id="vnTelegram" placeholder="@username" />
+            </div>
+            <button type="submit" class="btn btn-primary btn-block" id="createQrBtn" data-i18n="genQrBtn">
+              Tạo mã VietQR thanh toán
+            </button>
+          </form>
+
+          <div id="qrResultPanel" class="qr-panel hidden">
+            <div style="font-size:0.84rem;color:var(--text-muted)" data-i18n="qrScanHint">
+              Mở app ngân hàng và quét mã VietQR dưới đây:
+            </div>
+            <div class="qr-image-wrap">
+              <img id="qrImage" src="" alt="Dynamic VietQR payment code" />
+            </div>
+            <div id="qrDemoWarning" class="notice-box hidden" data-i18n="qrDemoWarn">
+              Chế độ xem trước: chủ studio chưa điền STK ngân hàng thật trong docs/config.js. Khi triển khai, mã QR sẽ trỏ trực tiếp về tài khoản của bạn.
+            </div>
+            <div class="transfer-row">
+              <span><strong data-i18n="qrBank">Ngân hàng / STK:</strong> <span class="mono" id="qrBankText"></span></span>
+              <button type="button" class="copy-btn" data-copy-target="qrAccRaw">Copy</button>
+            </div>
+            <div class="transfer-row">
+              <span><strong data-i18n="qrAmount">Số tiền:</strong> <span class="mono" id="qrAmountText"></span></span>
+              <button type="button" class="copy-btn" data-copy-target="qrAmountRaw">Copy</button>
+            </div>
+            <div class="transfer-row">
+              <span><strong data-i18n="qrMemo">Nội dung CK:</strong> <span class="mono" style="color:var(--apricot-soft)" id="qrMemoText"></span></span>
+              <button type="button" class="copy-btn" data-copy-target="qrMemoText">Copy</button>
+            </div>
+            <div class="notice-box notice-success" data-i18n="qrAfterNote">
+              Sau khi chuyển đúng nội dung trên, hệ thống tự đối soát và gửi link tải qua Email/Telegram trong 3–60 giây (24/7 kể cả khi offline).
+            </div>
+          </div>
+        </div>
+
+        <!-- INTL FLOW -->
+        <div id="intlPanel" class="hidden">
+          <div class="mini-card" style="background:#080a10">
+            <div class="mono" style="font-size:0.78rem;color:var(--apricot-soft)">INTERNATIONAL CHECKOUT</div>
+            <p id="intlNoteText" style="margin-top:0.5rem;font-size:0.9rem"></p>
+            <div style="display:grid;gap:0.65rem;margin-top:1rem">
+              <a id="intlPrimaryBtn" class="btn btn-primary btn-block" href="#" target="_blank" rel="noopener">
+                Pay securely (USD)
+              </a>
+              <a id="intlEmailBtn" class="btn btn-secondary btn-block" href="#">
+                Request Invoice via Email (Payoneer / Wise / Card)
+              </a>
+              <a id="intlTelegramBtn" class="btn btn-ghost btn-block" href="#" target="_blank" rel="noopener">
+                Order via Telegram Bot
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
